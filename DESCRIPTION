@@ -1,0 +1,22 @@
+Package: simpsonsapi
+Title: R Wrapper for The Simpsons API
+Version: 0.1.0
+Authors@R: person("Sebastian", "Ramirez-Ruiz",
+    email = "sebastian.ramirezruiz@eui.eu",
+    role  = c("aut", "cre"))
+Description: A minimal httr2-based client for The Simpsons API
+    (https://thesimpsonsapi.com/). Designed as a teaching example
+    for wrapping REST APIs with httr2: how to define a base request,
+    add path segments and query parameters, parse JSON responses,
+    and handle pagination.
+URL: https://github.com/seramirezruiz/simpsonsapi
+BugReports: https://github.com/seramirezruiz/simpsonsapi/issues
+License: MIT
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.2
+Imports:
+    httr2,
+    tibble,
+    purrr,
+    dplyr
